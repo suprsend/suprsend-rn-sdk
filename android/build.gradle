@@ -1,0 +1,74 @@
+// Defaults used when the app's root project doesn't set these.
+ext.SuprSendReactNative = [
+  minSdkVersion: 21,
+  compileSdkVersion: 34
+]
+
+ext.getExtOrDefault = { prop ->
+  if (rootProject.ext.has(prop)) {
+    return rootProject.ext.get(prop)
+  }
+
+  return SuprSendReactNative[prop]
+}
+
+// The minor version of the app's React Native ("89" for 0.89.0), or null when it can't be read.
+def reactNativeMinorVersion = {
+  try {
+    def version = providers.exec {
+      workingDir(rootDir)
+      commandLine("node", "--print", "require('react-native/package.json').version")
+    }.standardOutput.asText.get().trim()
+    return version.tokenize(".")[1].toInteger()
+  } catch (Throwable ignored) {
+    return null
+  }
+}()
+
+// React Native 0.82+ always runs the New Architecture. Before that it's the app's `newArchEnabled` property.
+def isNewArchitectureEnabled = {
+  if (reactNativeMinorVersion != null && reactNativeMinorVersion >= 82) {
+    return true
+  }
+  return rootProject.hasProperty("newArchEnabled") && rootProject.getProperty("newArchEnabled") == "true"
+}()
+
+apply plugin: "com.android.library"
+
+if (project.extensions.findByName("kotlin") == null) {
+  apply plugin: "kotlin-android"
+}
+
+if (isNewArchitectureEnabled) {
+  // Generates the module's spec from src/NativeSuprSendReactNative.ts.
+  apply plugin: "com.facebook.react"
+}
+
+android {
+  namespace "com.suprsend.reactnative"
+
+  compileSdkVersion getExtOrDefault("compileSdkVersion")
+
+  defaultConfig {
+    minSdkVersion getExtOrDefault("minSdkVersion")
+    buildConfigField "boolean", "IS_NEW_ARCHITECTURE_ENABLED", isNewArchitectureEnabled.toString()
+  }
+
+  buildFeatures {
+    buildConfig true
+  }
+
+  sourceSets {
+    main {
+      // One module class per architecture; the logic they share is in src/main.
+      java.srcDirs += [isNewArchitectureEnabled ? "src/newarch/java" : "src/oldarch/java"]
+    }
+  }
+}
+
+dependencies {
+  implementation "com.facebook.react:react-android"
+
+  // The native SuprSend SDK. `api`, so the app can also use it directly (for its own FCM service, for example).
+  api "com.suprsend:native:3.1.0"
+}
