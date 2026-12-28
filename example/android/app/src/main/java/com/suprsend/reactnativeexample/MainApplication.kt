@@ -1,4 +1,4 @@
-package suprsend.reactnativesdk.example
+package com.suprsend.reactnativeexample
 
 import android.app.Application
 import com.facebook.react.PackageList

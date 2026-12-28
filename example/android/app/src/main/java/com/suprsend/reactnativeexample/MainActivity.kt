@@ -1,4 +1,4 @@
-package suprsend.reactnativesdk.example
+package com.suprsend.reactnativeexample
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

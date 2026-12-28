@@ -35,5 +35,17 @@
             <data android:scheme="com.suprsend" />
         </intent-filter>
       </activity>
+
+      <!-- SuprSend's FCM service: receives push messages, shows the notification and keeps the push token up to
+           date. The SDK already adds it to your app's manifest, so you don't need this block; it is written out
+           here to show what the app ends up with (see docs/ANDROID_PUSH_SETUP.md). -->
+      <service
+        android:name="app.suprsend.fcm.SSFirebaseMessagingService"
+        android:enabled="true"
+        android:exported="false">
+        <intent-filter>
+            <action android:name="com.google.firebase.MESSAGING_EVENT" />
+        </intent-filter>
+      </service>
     </application>
 </manifest>

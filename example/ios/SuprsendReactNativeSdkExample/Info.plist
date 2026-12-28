@@ -30,7 +30,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>CFBundleURLName</key>
-			<string>suprsend.reactnativesdk.example</string>
+			<string>com.suprsend.reactnativeexample</string>
 			<key>CFBundleURLSchemes</key>
 			<array>
 				<string>com.suprsend</string>

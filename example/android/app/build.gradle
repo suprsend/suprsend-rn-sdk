@@ -77,9 +77,9 @@ android {
     buildToolsVersion rootProject.ext.buildToolsVersion
     compileSdk rootProject.ext.compileSdkVersion
 
-    namespace "suprsend.reactnativesdk.example"
+    namespace "com.suprsend.reactnativeexample"
     defaultConfig {
-        applicationId "suprsend.reactnativesdk.example"
+        applicationId "com.suprsend.reactnativeexample"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode 1
