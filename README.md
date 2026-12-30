@@ -50,7 +50,7 @@ The SDK works with Swift Package Manager (SwiftPM) and with CocoaPods. Use the o
 
 #### SwiftPM
 
-Nothing to add. React Native links the SDK's Swift package, which fetches `suprsend-swift-sdk` 2.2.0 or newer. After installing the npm package, run:
+Nothing to add. React Native links the SDK's Swift package, which fetches `suprsend-swift-sdk` 2.2.1 or newer. After installing the npm package, run:
 
 ```sh
 npx react-native spm
@@ -58,7 +58,7 @@ npx react-native spm
 
 #### CocoaPods
 
-The SDK needs the `SuprSendSwift` pod, 2.2.0 or newer. CocoaPods' own registry is read-only and doesn't have that version, so your Podfile gets it from GitHub. Add the two lines marked below to `ios/Podfile`, then run `pod install` in the `ios` folder:
+The SDK needs the `SuprSendSwift` pod, 2.2.1 or newer. CocoaPods' own registry is read-only and doesn't have that version, so your Podfile gets it from GitHub. Add the two lines marked below to `ios/Podfile`, then run `pod install` in the `ios` folder:
 
 ```ruby
 require_relative '../node_modules/@suprsend/react-native-sdk/scripts/suprsend_pods' # add this line
@@ -75,7 +75,7 @@ end
 `suprsend_native_sdk!` pins the version of the native SDK that matches the installed `@suprsend/react-native-sdk`, so upgrading the npm package never needs a Podfile change. It is the same as writing this line yourself:
 
 ```ruby
-pod 'SuprSendSwift', :git => 'https://github.com/suprsend/suprsend-swift-sdk.git', :tag => '2.2.0'
+pod 'SuprSendSwift', :git => 'https://github.com/suprsend/suprsend-swift-sdk.git', :tag => '2.2.1'
 ```
 
 Without it, `pod install` fails with the error below. CocoaPods then suggests `pod repo update`, which doesn't help; the fix is the line above.
@@ -84,7 +84,7 @@ Without it, `pod install` fails with the error below. CocoaPods then suggests `p
 [!] CocoaPods could not find compatible versions for pod "SuprSendSwift":
   In Podfile:
     SuprSendReactNative (from `../node_modules/@suprsend/react-native-sdk`) was resolved to 3.0.0, which depends on
-      SuprSendSwift (~> 2.2)
+      SuprSendSwift (>= 2.2.1, ~> 2.2)
 ```
 
 Add it only when your app builds with CocoaPods. With SwiftPM it would link the native SDK twice.

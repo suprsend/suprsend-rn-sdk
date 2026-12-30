@@ -2134,9 +2134,9 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/core
     - ReactNativeDependencies
-    - SuprSendSwift (~> 2.2)
+    - SuprSendSwift (>= 2.2.1, ~> 2.2)
     - Yoga
-  - SuprSendSwift (2.2.0)
+  - SuprSendSwift (2.2.1)
   - Yoga (0.0.0):
     - React-Core-prebuilt
 
@@ -2231,7 +2231,7 @@ DEPENDENCIES:
   - ReactNativeDependencies (from `../node_modules/react-native/third-party-podspecs/ReactNativeDependencies.podspec`)
   - SocketRocket (from `build/rndeps-facades/SocketRocket`)
   - SuprSendReactNative (from `../..`)
-  - SuprSendSwift (from `https://github.com/suprsend/suprsend-swift-sdk.git`, tag `2.2.0`)
+  - SuprSendSwift (from `https://github.com/suprsend/suprsend-swift-sdk.git`, tag `2.2.1`)
   - Yoga (from `build/rncore-facades/Yoga`)
 
 EXTERNAL SOURCES:
@@ -2416,14 +2416,14 @@ EXTERNAL SOURCES:
     :path: "../.."
   SuprSendSwift:
     :git: https://github.com/suprsend/suprsend-swift-sdk.git
-    :tag: 2.2.0
+    :tag: 2.2.1
   Yoga:
     :path: build/rncore-facades/Yoga
 
 CHECKOUT OPTIONS:
   SuprSendSwift:
     :git: https://github.com/suprsend/suprsend-swift-sdk.git
-    :tag: 2.2.0
+    :tag: 2.2.1
 
 SPEC CHECKSUMS:
   AsyncStorage: ed37890773b20324d79a64881992e75a51785a05
@@ -2514,8 +2514,8 @@ SPEC CHECKSUMS:
   ReactCommon: 5aac59507ae9a978ae0fcddc91deb00897bd34e7
   ReactNativeDependencies: 0a738c857a038978517a576cad35e0bf3bd7b437
   SocketRocket: 37aec555668fb852ec12e3c0de59a86ca58f0871
-  SuprSendReactNative: 2e32ec4efc8633f071e27f93575fc0cec0d7e3a8
-  SuprSendSwift: da26dc5986e37f377aa035a3ed4c93a83ef01795
+  SuprSendReactNative: b0d5e802ae46a62f24605cfbb0302fc020c65537
+  SuprSendSwift: 214904deca9b289f4e58eb0d646df2546f97db2c
   Yoga: d1c536142c5ff8ec8cd856ab2a7c227a1d875c8e
 
 PODFILE CHECKSUM: 37fca6a12e8f46501869685754b1bed272592fff

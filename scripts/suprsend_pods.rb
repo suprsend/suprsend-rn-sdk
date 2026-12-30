@@ -27,11 +27,11 @@ SUPRSEND_SWIFT_SDK_GIT = 'https://github.com/suprsend/suprsend-swift-sdk.git'.fr
 
 # The SuprSendSwift release this version of the React Native SDK is built against. Keep it in step with
 # `s.dependency "SuprSendSwift"` in the podspec and with Package.swift.
-SUPRSEND_SWIFT_SDK_VERSION = '2.2.0'.freeze
+SUPRSEND_SWIFT_SDK_VERSION = '2.2.1'.freeze
 
 # Adds the native SuprSend iOS SDK to the current target. It is the same as writing:
 #
-#   pod 'SuprSendSwift', :git => 'https://github.com/suprsend/suprsend-swift-sdk.git', :tag => '2.2.0'
+#   pod 'SuprSendSwift', :git => 'https://github.com/suprsend/suprsend-swift-sdk.git', :tag => '2.2.1'
 #
 # Pass `:tag` to use another release of the native SDK.
 def suprsend_native_sdk!(options = {})
