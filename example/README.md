@@ -85,7 +85,7 @@ xcrun simctl openurl booted "com.suprsend://profile"
 
 ## Android push notifications (FCM)
 
-The example builds without Firebase. To receive push, add your Firebase project's `google-services.json` to `android/app`. The Firebase app in it must have the package name `suprsend.reactnativesdk.example`. The Gradle files already have the plugin and the Firebase Messaging dependency from [Android Push Setup](../docs/ANDROID_PUSH_SETUP.md), and apply the plugin when the file is there.
+The example builds without Firebase. To receive push, add your Firebase project's `google-services.json` to `android/app`. The Firebase app in it must have the package name `com.suprsend.reactnativeexample`. The Gradle files already have the plugin and the Firebase Messaging dependency from [Android Push Setup](../docs/ANDROID_PUSH_SETUP.md), and apply the plugin when the file is there.
 
 The app asks for the notification permission on the Home screen (Android 13 and later).
 
@@ -99,7 +99,7 @@ Push is handled natively on iOS. The example already has the setup from [iOS Pus
 
 To run on a device you still need to:
 
-1. Set your team in **Signing & Capabilities** for both targets, and enable the **Push Notifications** capability for the app's bundle id (`suprsend.reactnativesdk.example`) in your Apple Developer account.
+1. Set your team in **Signing & Capabilities** for both targets, and enable the **Push Notifications** capability for the app's bundle id (`com.suprsend.reactnativeexample`) in your Apple Developer account.
 2. Upload your APNs auth key or certificate to the SuprSend dashboard.
 
 ### Images in notifications
