@@ -295,7 +295,7 @@ end
 
 **Swift Package Manager:**
 
-1. In Xcode, open **File > Add Package Dependencies…** and enter `https://github.com/suprsend/suprsend-swift-sdk`. Keep **Up to Next Major Version**, starting from `2.2.0`.
+1. In Xcode, open **File > Add Package Dependencies…** and enter `https://github.com/suprsend/suprsend-swift-sdk`. Keep **Up to Next Major Version**, starting from `2.2.1`.
 2. In the products dialog, add **SuprSendSwift** to your `NotificationService` target and nothing to the app target, which gets the SDK through the React Native module.
 
 If your app uses Swift Package Manager, the extension must use it too. Don't add the native SDK to the extension in `ios/Podfile`: the extension would compile against the Swift package but link the pod, and the build fails with `Undefined symbol: SuprSend.SuprSendNotificationService`.

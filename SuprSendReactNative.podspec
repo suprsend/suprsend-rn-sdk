@@ -26,14 +26,14 @@ Pod::Spec.new do |s|
   s.swift_version = "5.0"
   s.pod_target_xcconfig = { "DEFINES_MODULE" => "YES" }
 
-  # The module needs SuprSendSwift 2.2.0+. CocoaPods trunk is read-only and stops at 2.0.0, so the app's Podfile
+  # The module needs SuprSendSwift 2.2.1+. CocoaPods trunk is read-only and stops at 2.0.0, so the app's Podfile
   # must supply the pod from the GitHub tag. scripts/suprsend_pods.rb does it:
   #   require_relative '../node_modules/@suprsend/react-native-sdk/scripts/suprsend_pods'
   #   target 'MyApp' do
   #     suprsend_native_sdk!
   #   end
   # Without it `pod install` fails here instead of building an old SDK.
-  s.dependency "SuprSendSwift", "~> 2.2"
+  s.dependency "SuprSendSwift", "~> 2.2", ">= 2.2.1"
 
   if respond_to?(:install_modules_dependencies, true)
     install_modules_dependencies(s)

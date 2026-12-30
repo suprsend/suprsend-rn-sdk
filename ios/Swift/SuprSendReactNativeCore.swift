@@ -1,7 +1,7 @@
 import Foundation
 import SuprSendSwift
 
-// Needs SuprSendSwift 2.2.0+. Swift Package Manager (Package.swift) resolves it by itself; with CocoaPods the app's
+// Needs SuprSendSwift 2.2.1+. Swift Package Manager (Package.swift) resolves it by itself; with CocoaPods the app's
 // Podfile supplies it from the GitHub tag (see the podspec).
 
 /// The module's logic. The React Native module (`ios/ObjC/SuprSendReactNative.mm`) forwards every call from

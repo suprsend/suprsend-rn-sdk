@@ -2,7 +2,7 @@
 
 ## 3.0.0
 
-A rewrite on the current native SuprSend SDKs: Android `com.suprsend:native` 3.1.0 and iOS `SuprSendSwift` 2.2.0. It has the same methods as the SuprSend web and Flutter SDKs.
+A rewrite on the current native SuprSend SDKs: Android `com.suprsend:native` 3.1.0 and iOS `SuprSendSwift` 2.2.1. It has the same methods as the SuprSend web and Flutter SDKs.
 
 This version has breaking changes. Refer the [migration guide](docs/MIGRATION_FROM_V2.md) to upgrade from v2.
 
@@ -15,7 +15,7 @@ This version has breaking changes. Refer the [migration guide](docs/MIGRATION_FR
 - **Call `SuprSend.identify` on every app launch.** The SDK doesn't restore the user between launches.
 - **Renamed methods:** `setEmail`/`unSetEmail`, `setSms`/`unSetSms`, `setWhatsApp`/`unSetWhatsApp` are now `addEmail`/`removeEmail`, `addSMS`/`removeSMS`, `addWhatsapp`/`removeWhatsapp`; `unSet` is `unset`; the FCM token methods are `user.addPush`/`user.removePush`; `reset({ unsubscribe_push })` is `reset({ unsubscribePush })`.
 - **Removed methods:** `purchaseMade`, `setSuperProperties`, `unSetSuperProperty`, `flush`, `setLogLevel`, `showNotification`, `askNotificationPermission`, `initXiaomi`, `setAndroidXiaomiPush`, `unSetAndroidXiaomiPush`.
-- **iOS apps that build with CocoaPods must add two lines to `ios/Podfile`.** The SDK needs `SuprSendSwift` 2.2.0+, which CocoaPods' own registry (now read-only) doesn't have, so the Podfile gets it from GitHub. See [iOS installation](README.md#ios).
+- **iOS apps that build with CocoaPods must add two lines to `ios/Podfile`.** The SDK needs `SuprSendSwift` 2.2.1+, which CocoaPods' own registry (now read-only) doesn't have, so the Podfile gets it from GitHub. See [iOS installation](README.md#ios).
 - **iOS push setup changed.** See [iOS Push Setup](docs/IOS_PUSH_SETUP.md).
 
 ### Added

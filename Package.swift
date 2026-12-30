@@ -29,7 +29,7 @@ let package = Package(
     .package(name: "ReactNative", path: "../../../../xcframeworks"),
     .package(name: "React-GeneratedCode", path: "../../../ios"),
     // Keep the version in step with the podspec and scripts/suprsend_pods.rb.
-    .package(url: "https://github.com/suprsend/suprsend-swift-sdk.git", from: "2.2.0"),
+    .package(url: "https://github.com/suprsend/suprsend-swift-sdk.git", from: "2.2.1"),
   ],
   targets: [
     .target(
