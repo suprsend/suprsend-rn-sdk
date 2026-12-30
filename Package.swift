@@ -20,7 +20,8 @@ let reactNative: [Target.Dependency] = [
 
 let package = Package(
   name: "SuprSendReactNative",
-  platforms: [.iOS("15.1")],
+  // iOS 15.0, the minimum of the native SuprSend SDK. Keep it the same as `s.platforms` in the podspec.
+  platforms: [.iOS(.v15)],
   products: [
     .library(name: "SuprSendReactNative", targets: ["SuprSendReactNative", "SuprSendReactNativeObjC"]),
   ],
